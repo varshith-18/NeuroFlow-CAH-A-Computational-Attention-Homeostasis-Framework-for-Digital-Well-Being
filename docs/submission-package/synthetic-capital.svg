@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic Attention Capital over 8 weeks</title>
+  <desc id="desc">Line chart showing Attention Capital rising from 42 to 69 over eight weeks.</desc>
+  <rect width="900" height="520" fill="#08131e" rx="24" />
+  <text x="48" y="48" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="28" font-weight="700">Synthetic Attention Capital Over 8 Weeks</text>
+  <line x1="88" y1="430" x2="820" y2="430" stroke="#334155" stroke-width="2" />
+  <line x1="88" y1="90" x2="88" y2="430" stroke="#334155" stroke-width="2" />
+  <text x="32" y="120" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">75</text>
+  <text x="32" y="430" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">35</text>
+  <polyline fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="88,300 192,280 296,255 400,228 504,201 608,173 712,146 816,118" />
+  <g fill="#67e8f9">
+    <circle cx="88" cy="300" r="6" />
+    <circle cx="192" cy="280" r="6" />
+    <circle cx="296" cy="255" r="6" />
+    <circle cx="400" cy="228" r="6" />
+    <circle cx="504" cy="201" r="6" />
+    <circle cx="608" cy="173" r="6" />
+    <circle cx="712" cy="146" r="6" />
+    <circle cx="816" cy="118" r="6" />
+  </g>
+  <g fill="#cbd5e1" font-family="Arial, sans-serif" font-size="14">
+    <text x="76" y="455">W1</text>
+    <text x="180" y="455">W2</text>
+    <text x="284" y="455">W3</text>
+    <text x="388" y="455">W4</text>
+    <text x="492" y="455">W5</text>
+    <text x="596" y="455">W6</text>
+    <text x="700" y="455">W7</text>
+    <text x="804" y="455">W8</text>
+  </g>
+  <text x="635" y="82" fill="#a5f3fc" font-family="Arial, sans-serif" font-size="16">42 → 69</text>
+</svg>
