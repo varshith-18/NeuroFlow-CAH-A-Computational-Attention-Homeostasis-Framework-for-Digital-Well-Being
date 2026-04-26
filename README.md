@@ -31,7 +31,7 @@ Digital well-being tools largely focus on passive monitoring rather than active 
 
 ```mermaid
 flowchart TD
-   A[Behavior Signals<br/>app switching, sleep, stimulation] --> B[Computational Layer<br/>CAH | DWI | SPBI | ACF]
+   A[Behavior Signals<br/>app switching, sleep, stimulation] --> B[Computational Layer<br/>CAH, DWI, SPBI, ACF]
    B --> C[Prediction Layer<br/>Digital Twin + Attention Decay]
    C --> D[Intervention Layer<br/>NHRG + ADR + AI Coaching]
    D --> E[Outcome Layer<br/>Improved Digital Wellness]
